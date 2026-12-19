@@ -1,0 +1,12 @@
+===== C =====
+Threads=0 Primes=664579 AvgTime=1.280 s
+Threads=2 Primes=664579 AvgTime=0.635 s
+Threads=4 Primes=664579 AvgTime=0.346 s
+Threads=8 Primes=664579 AvgTime=0.346 s
+Threads=12 Primes=664579 AvgTime=0.674 s
+===== Java =====
+Threads=0 Primes=664579 AvgTime=2.156 s
+Threads=2 Primes=664579 AvgTime=0.635 s
+Threads=4 Primes=664579 AvgTime=0.324 s
+Threads=8 Primes=664579 AvgTime=0.266 s
+Threads=12 Primes=664579 AvgTime=0.269 s
